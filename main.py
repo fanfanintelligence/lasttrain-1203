@@ -1,8 +1,7 @@
 #!/usr/bin/env python3
 import os
-LINE = ("I board the last train with half an umbrella, the platform lights "
-        "already wiping the night off the windows, the carriage holding me "
-        "like a held breath.")
+LINE = ("The last train leaves the platform lights behind; the carriage "
+        "knows my stop by heart, slowing before I do.")
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
     f.write(LINE)
